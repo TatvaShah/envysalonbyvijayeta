@@ -1,0 +1,364 @@
+{
+ "/images/after.jpg": {
+  "w": 576,
+  "h": 1024,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   576
+  ],
+  "base": "/images/_opt/after.8fa5abb335",
+  "stamp": "8fa5abb335"
+ },
+ "/images/before.jpg": {
+  "w": 576,
+  "h": 1024,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   576
+  ],
+  "base": "/images/_opt/before.8bdea22a48",
+  "stamp": "8bdea22a48"
+ },
+ "/images/blowout-in-chair.jpg": {
+  "w": 640,
+  "h": 1136,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640
+  ],
+  "base": "/images/_opt/blowout-in-chair.ec44baa993",
+  "stamp": "ec44baa993"
+ },
+ "/images/logo-ink.png": {
+  "w": 730,
+  "h": 730,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   730
+  ],
+  "base": "/images/_opt/logo-ink.b6b59ae275",
+  "stamp": "b6b59ae275"
+ },
+ "/images/logo-light.png": {
+  "w": 730,
+  "h": 730,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   730
+  ],
+  "base": "/images/_opt/logo-light.d573179c2c",
+  "stamp": "d573179c2c"
+ },
+ "/images/logo.png": {
+  "w": 730,
+  "h": 730,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   730
+  ],
+  "base": "/images/_opt/logo.00fdd898eb",
+  "stamp": "00fdd898eb"
+ },
+ "/images/og-photo.jpg": {
+  "w": 480,
+  "h": 630,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/og-photo.1c2bbc5a97",
+  "stamp": "1c2bbc5a97"
+ },
+ "/images/reel-blonde-poster.jpg": {
+  "w": 1080,
+  "h": 1900,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080
+  ],
+  "base": "/images/_opt/reel-blonde-poster.5995c7de01",
+  "stamp": "5995c7de01"
+ },
+ "/images/reel-curtain-poster.jpg": {
+  "w": 1080,
+  "h": 1936,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080
+  ],
+  "base": "/images/_opt/reel-curtain-poster.ee10a751e0",
+  "stamp": "ee10a751e0"
+ },
+ "/images/reel-reveal-poster.jpg": {
+  "w": 1080,
+  "h": 1920,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080
+  ],
+  "base": "/images/_opt/reel-reveal-poster.b241f2db7f",
+  "stamp": "b241f2db7f"
+ },
+ "/images/reel-transformation-poster.jpg": {
+  "w": 1080,
+  "h": 1920,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080
+  ],
+  "base": "/images/_opt/reel-transformation-poster.4f5188669f",
+  "stamp": "4f5188669f"
+ },
+ "/images/sleek-bob.jpg": {
+  "w": 1080,
+  "h": 1440,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080
+  ],
+  "base": "/images/_opt/sleek-bob.8196024ac9",
+  "stamp": "8196024ac9"
+ },
+ "/images/vijayeta.jpg": {
+  "w": 2047,
+  "h": 2048,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200,
+   1600,
+   2047
+  ],
+  "base": "/images/_opt/vijayeta.7d8de92be9",
+  "stamp": "7d8de92be9"
+ },
+ "/images/work-01.jpg": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200
+  ],
+  "base": "/images/_opt/work-01.cb95a8b138",
+  "stamp": "cb95a8b138"
+ },
+ "/images/work-02.jpg": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200
+  ],
+  "base": "/images/_opt/work-02.19f257cf0e",
+  "stamp": "19f257cf0e"
+ },
+ "/images/work-03.jpg": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200
+  ],
+  "base": "/images/_opt/work-03.1c379fca8d",
+  "stamp": "1c379fca8d"
+ },
+ "/images/work-04.jpg": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200
+  ],
+  "base": "/images/_opt/work-04.267707fcbd",
+  "stamp": "267707fcbd"
+ },
+ "/images/work-05.jpg": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200
+  ],
+  "base": "/images/_opt/work-05.2b21eab27f",
+  "stamp": "2b21eab27f"
+ },
+ "/images/work-06.jpg": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200
+  ],
+  "base": "/images/_opt/work-06.a8e79a7247",
+  "stamp": "a8e79a7247"
+ },
+ "/images/work-07.jpg": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200
+  ],
+  "base": "/images/_opt/work-07.ca6736c71d",
+  "stamp": "ca6736c71d"
+ },
+ "/images/work-08.jpg": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200
+  ],
+  "base": "/images/_opt/work-08.13fe791c5e",
+  "stamp": "13fe791c5e"
+ },
+ "/images/work-09.jpg": {
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   900
+  ],
+  "base": "/images/_opt/work-09.dd1607a441",
+  "stamp": "dd1607a441"
+ },
+ "/images/work-10.jpg": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200
+  ],
+  "base": "/images/_opt/work-10.c28b89860c",
+  "stamp": "c28b89860c"
+ }
+}
